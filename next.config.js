@@ -20,6 +20,8 @@ const nextConfig = {
 
   // Enable experimental features for faster dev
   experimental: {
+    // Disable CSR bailout check to prevent _not-found prerender errors
+    missingSuspenseWithCSRBailout: false,
     // Optimize package imports for faster builds
     optimizePackageImports: [
       'lucide-react',

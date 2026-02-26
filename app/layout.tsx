@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { Inter } from 'next/font/google'
 import Script from 'next/script'
+import { Suspense } from 'react'
 import './globals.css'
 import { IframeLoggerInit } from '@/components/IframeLoggerInit'
 import ErrorBoundary from '@/components/ErrorBoundary'
@@ -25,11 +26,15 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <body className={inter.className} suppressHydrationWarning>
-        <IframeLoggerInit />
+        <Suspense fallback={null}>
+          <IframeLoggerInit />
+        </Suspense>
         <ErrorBoundary>
-          <AgentInterceptorProvider>
-            {children}
-          </AgentInterceptorProvider>
+          <Suspense fallback={null}>
+            <AgentInterceptorProvider>
+              {children}
+            </AgentInterceptorProvider>
+          </Suspense>
         </ErrorBoundary>
         {/* Architect Badge — architect.new */}
         {!isPaidUser && <Script id="architect-badge" strategy="afterInteractive">{`

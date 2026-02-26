@@ -1,17 +1,30 @@
-import Link from 'next/link'
-
 export default function NotFound() {
   return (
-    <div className="min-h-screen bg-gradient-to-br from-gray-900 to-gray-800 flex items-center justify-center">
-      <div className="text-center">
-        <h1 className="text-6xl font-bold text-white mb-4">404</h1>
-        <p className="text-gray-300 text-lg mb-6">Page not found</p>
-        <Link
+    <div style={{
+      minHeight: '100vh',
+      display: 'flex',
+      alignItems: 'center',
+      justifyContent: 'center',
+      backgroundColor: '#0f172a',
+      fontFamily: 'system-ui, -apple-system, sans-serif',
+    }}>
+      <div style={{ textAlign: 'center' }}>
+        <h1 style={{ fontSize: '4rem', fontWeight: 'bold', color: '#e2e8f0', marginBottom: '1rem' }}>404</h1>
+        <p style={{ color: '#94a3b8', fontSize: '1.125rem', marginBottom: '1.5rem' }}>Page not found</p>
+        <a
           href="/"
-          className="px-6 py-3 bg-white text-gray-900 rounded-lg font-medium hover:bg-gray-100 transition-colors"
+          style={{
+            display: 'inline-block',
+            padding: '0.75rem 1.5rem',
+            backgroundColor: '#e2e8f0',
+            color: '#0f172a',
+            borderRadius: '0.5rem',
+            fontWeight: 500,
+            textDecoration: 'none',
+          }}
         >
           Go Home
-        </Link>
+        </a>
       </div>
     </div>
   )
