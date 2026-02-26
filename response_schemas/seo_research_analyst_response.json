@@ -1,0 +1,48 @@
+{
+  "agent_name": "SEO Research Analyst",
+  "agent_id": "69a04108cda89b2424504197",
+  "description": "Deeply analyzes a website URL to understand the business, its niche, target audience, key products/services, unique selling points, and competitive landscape for SEO outreach",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "business_overview": {
+      "name": "string",
+      "description": "string",
+      "niche": "string",
+      "products_services": "string",
+      "value_proposition": "string",
+      "target_audience": "string"
+    },
+    "keyword_analysis": {
+      "primary_keywords": "string",
+      "secondary_keywords": "string",
+      "long_tail_keywords": "string"
+    },
+    "competitor_analysis": "string",
+    "content_gaps": "string",
+    "backlink_opportunities": "string",
+    "recommended_platforms": "string",
+    "outreach_strategy": "string"
+  },
+  "example_response": {
+    "business_overview": {
+      "name": "sample string",
+      "description": "sample string",
+      "niche": "sample string",
+      "products_services": "sample string",
+      "value_proposition": "sample string",
+      "target_audience": "sample string"
+    },
+    "keyword_analysis": {
+      "primary_keywords": "sample string",
+      "secondary_keywords": "sample string",
+      "long_tail_keywords": "sample string"
+    },
+    "competitor_analysis": "sample string",
+    "content_gaps": "sample string",
+    "backlink_opportunities": "sample string",
+    "recommended_platforms": "sample string",
+    "outreach_strategy": "sample string"
+  }
+}

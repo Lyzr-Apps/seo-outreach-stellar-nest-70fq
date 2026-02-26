@@ -1,0 +1,24 @@
+{
+  "agent_name": "Outreach Content Generator",
+  "agent_id": "69a040f263ea1b2a091a1dc4",
+  "description": "Generates strategic, natural-sounding outreach content (comments, responses, forum posts) that provide genuine value while subtly incorporating backlinks",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "platform": "string",
+    "content_pieces": "string",
+    "strategy_notes": "string",
+    "anchor_text_suggestions": "string",
+    "engagement_tips": "string",
+    "posting_schedule": "string"
+  },
+  "example_response": {
+    "platform": "sample string",
+    "content_pieces": "sample string",
+    "strategy_notes": "sample string",
+    "anchor_text_suggestions": "sample string",
+    "engagement_tips": "sample string",
+    "posting_schedule": "sample string"
+  }
+}
